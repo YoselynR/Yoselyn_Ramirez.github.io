@@ -2,7 +2,7 @@ project:
   type: website
   output-dir: docs
 website:
-  title: "Yoselyn_Ramirez"
+  title: "Yoselyn Ramirez"
   navbar:
     left:
       - href: index.qmd
