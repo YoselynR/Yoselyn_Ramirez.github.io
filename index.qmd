@@ -1,6 +1,6 @@
 ---
 title: "Yos Ramirez"
-image: images/Yoselyn Ramirez_MEDS Headshot 2024_0029.jpeg
+image: images/YoselynRamirez_Headshot.jpeg
 about: 
   template: trestles
   links: 

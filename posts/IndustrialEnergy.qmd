@@ -75,9 +75,9 @@ Our project, advised by **Dr. Eric Masanet** at UCSB's Bren School of Environmen
 
 Manufacturing is a double-edged sword. On one hand, it's essential to our quality of life and economic vitality. On the other, it’s an enormous energy consumer and polluter. Take a closer look:
 
--   Industrial activity emits carbon dioxide (CO₂), nitrogen oxides (NOₓ), and sulfur dioxide (SO₂).
+- Industrial activity emits carbon dioxide (CO₂), nitrogen oxides (NOₓ), and sulfur dioxide (SO₂).
 
--   These emissions impact climate, public health, and air quality.
+- These emissions impact climate, public health, and air quality.
 
 The good news? Analysts, researchers, and policy experts are actively working to improve efficiency and reduce emissions by building models that assess how manufacturing uses energy and where improvements can be made. For these experts to make progress, they need high-quality, accessible data and that’s where our project comes in.
 
@@ -111,11 +111,11 @@ Erin's boss wants to know:
 
 To answer these questions, Erin turns to the **Industrial Assessment Centers (IAC)** database the world’s largest dataset on industrial energy audits, with over 20,000 audits and 160,000 recommendations collected over 40+ years.<sup>3</sup> But there’s a problem:
 
--   The data lacks emissions factors.
+- The data lacks emissions factors.
 
--   Doesn’t account for changing electricity prices.
+- Doesn’t account for changing electricity prices.
 
--   And must be manually cleaned, integrated, and analyzed mostly in Excel.
+- And must be manually cleaned, integrated, and analyzed mostly in Excel.
 
 Each time new data is released, Erin has to redo this painstaking process from scratch.
 
@@ -149,9 +149,9 @@ Streamlined Process
 
 We designed the integrated dataset update workflow to minimize time:
 
--   Data download remains manual (to avoid fragile automation).
--   From there, a single script handles cleaning, formatting, calculations, and merging.
--   Analysts can now update the full dataset in under 30 minutes, a dramatic improvement over manual processing.
+- Data download remains manual (to avoid fragile automation).
+- From there, a single script handles cleaning, formatting, calculations, and merging.
+- Analysts can now update the full dataset in under 30 minutes, a dramatic improvement over manual processing.
 
 <h1 style="font-size: 16px;">
 
@@ -166,9 +166,9 @@ Built using Dash (Python) \[reference\], an open-source framework chosen for its
 
 <p>
 
--   Easy to use
--   Tailored for energy modelers
--   Fully open-source and hosted on GitHub
+- Easy to use
+- Tailored for energy modelers
+- Fully open-source and hosted on GitHub
 
 </p>
 :::
@@ -201,10 +201,10 @@ This allows analysts to move from questions to insights, without digging through
 
 Let’s revisit Erin’s motor replacement scenario. She can use the Industrial Energy Efficiency Data Explorer to filter for:
 
--   Location: CA\
--   ARC: Use Most Efficient Type of Electric Motors
--   Time Period: 1994–2024
--   Food Manufacturing
+- Location: CA\
+- ARC: Use Most Efficient Type of Electric Motors
+- Time Period: 1994–2024
+- Food Manufacturing
 
 What the dashboard reveals:
 
@@ -212,27 +212,27 @@ What the dashboard reveals:
 <img src="images/Electricity_savings.png" alt="Annual Electricity Savings Distribution Boxplot" style="width: 300px;"/>
 :::
 
--   <i>Electricity Savings:</i>\
-    Plants that implemented upgrades saved between 20,000 and 85,000 kWh/year.
+- <i>Electricity Savings:</i>\
+  Plants that implemented upgrades saved between 20,000 and 85,000 kWh/year.
 
 ::: {style="display: flex; justify-content: center; gap: 20px;"}
 <img src="images/Investment_payback1.png" alt="Implementation Cost Distribution (2024 Year PPI-Adjusted Dollars) Boxplot" style="width: 400px;"/> <img src="images/Investment_payback2.png" alt="Simple Payback Period Distribution Boxplot" style="width: 400px;"/>
 :::
 
--   <i>Investment & Payback:</i>\
-    Implementers often faced higher upfront costs and longer payback periods but moved forward anyway, suggesting they saw long-term value.
+- <i>Investment & Payback:</i>\
+  Implementers often faced higher upfront costs and longer payback periods but moved forward anyway, suggesting they saw long-term value.
 
 ::: {style="text-align: center;"}
 <img src="images/Emissions_avoided.png" alt="Annual Reduction in Carbon Dioxide (CO2) Distribution Boxplot" style="width: 300px;"/>
 :::
 
--   <i>Emissions Avoided:</i>\
-    Each implementation avoided 2,500–14,000 kg of CO₂ annually (equivalent to driving 6,000–35,000 miles in a typical car).
+- <i>Emissions Avoided:</i>\
+  Each implementation avoided 2,500–14,000 kg of CO₂ annually (equivalent to driving 6,000–35,000 miles in a typical car).
 
-    > *(Note: The boxplots shown in the dashboard include NOₓ and SO₂ estimates.)*
+  > *(Note: The boxplots shown in the dashboard include NOₓ and SO₂ estimates.)*
 
--   <i>Adoption Rates:</i>\
-    Motor upgrades were implemented far more often than rejected, signaling that barriers to adoption are relatively low.
+- <i>Adoption Rates:</i>\
+  Motor upgrades were implemented far more often than rejected, signaling that barriers to adoption are relatively low.
 
 Erin’s analysis shows that these upgrades not only save energy but also deliver measurable climate benefits at relatively low cost. That’s a strong case for incentives.
 
@@ -252,9 +252,9 @@ From this analysis, Erin can confidently recommend exploring incentives for effi
 
 We see this dashboard as just the beginning. Future enhancements include:
 
--   Extending emissions coverage to pre-1990 data
--   Incorporating temporal and technology shift analysis
--   Moving from Excel to a database with API access
+- Extending emissions coverage to pre-1990 data
+- Incorporating temporal and technology shift analysis
+- Moving from Excel to a database with API access
 
 These upgrades would make the tool even more powerful and easier to scale for wider use across states and sectors.
 
@@ -268,8 +268,8 @@ These upgrades would make the tool even more powerful and easier to scale for wi
 
 We’re deeply grateful to:
 
--   **Dr. Eric Masanet** and the **Industrial Sustainability Analysis Lab**
--   **Dr. Carmen Galaz Garcia** and **Dr. Sandy Sum** for their mentorship and support
+- **Dr. Eric Masanet** and the **Industrial Sustainability Analysis Lab**
+- **Dr. Carmen Galaz Garcia** and **Dr. Sandy Sum** for their mentorship and support
 
 And of course, thank you to the many contributors who made the IAC dataset possible.
 
