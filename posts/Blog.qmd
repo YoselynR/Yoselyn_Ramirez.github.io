@@ -19,9 +19,7 @@ Below, you'll find a list of my recent blog posts. Click on any image to read th
 
 [![Post 3 - Energy Carbon Dioxide Emissions](images/PolicyMakingPlot.png)](Energy_emissions_blog_post.qmd)
 
-[![Post 4 - Harnessing the Sun](images/main_results.png)](Harnessing_the_sun_blog_post.qmd)
-
-[![Post 5 - Energy Emissions](images/Industry.png)](IndustrialEnergy.qmd)
+[![Post 4 - Energy Emissions](images/Industry.png)](IndustrialEnergy.qmd)
 
 ---
 
