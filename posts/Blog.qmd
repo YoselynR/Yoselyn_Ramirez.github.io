@@ -7,9 +7,11 @@ draft: false
 output: html_document
 ---
 
-# Welcome to my Blogs
+# Code & stuff
 
-Welcome to my blog! Below, you'll find a list of my recent blog posts. Click on any image to read the full post and learn how that image was created with code.
+Welcome to my blogs! 
+
+Below, you'll find a list of my recent blog posts. Click on any image to read the full post and maybe learn how that image was created.
 
 [![Post 1 - Thomas Fire](images/AQI.png)](False-color-blog-Ramirez.qmd)
 
@@ -19,7 +21,7 @@ Welcome to my blog! Below, you'll find a list of my recent blog posts. Click on 
 
 [![Post 4 - Harnessing the Sun](images/main_results.png)](Harnessing_the_sun_blog_post.qmd)
 
-[![Post 5 - Energy Emissions](images/industry.png)](Energy_emissions_blog_post.qmd)
+[![Post 5 - Energy Emissions](images/Industry.png)](IndustrialEnergy.qmd)
 
 ---
 
