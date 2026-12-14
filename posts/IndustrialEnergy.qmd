@@ -53,7 +53,7 @@ Yos Ramirez
 
 </h1>
 
-Each team member will write their own
+My time in the MEDS program was best spent on this capstone, among my team. We started with simple data, made it complex, then plotted. We prototyped a page, presented for approval, and made it happen. At the end, we had a dashboard that was very proudly made. 
 
 # Introduction
 
