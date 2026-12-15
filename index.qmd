@@ -10,6 +10,9 @@ about:
     - text: GitHub
       href: https://github.com/YoselynR
       target: _blank
+    - text: Main Site
+      href: https://sites.google.com/pipeline.sbcc.edu/yoselynramirez/home
+      target: _blank
 ---
 
 # Welcome to Yos-land
